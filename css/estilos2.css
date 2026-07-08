@@ -1,0 +1,128 @@
+
+        body { 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Georgia', serif; 
+            background-color: #f5e6d3; 
+            color: #333;
+        }
+
+        header {
+            background-color: #4a0404;
+            color: #f5e6d3;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #d4af37;
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+
+        header h1 { 
+            margin: 0; 
+            font-size: 3.5em; 
+            letter-spacing: 3px;
+        }
+
+        header .tagline {
+            color: #d4af37;
+            font-size: 1.3em;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #2c1e14;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #4a0404;
+        }
+
+        .menu-link {
+            color: #f5e6d3;
+            text-decoration: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            font-size: 0.95em;
+            margin: 0 5px;
+            border-radius: 25px;
+            transition: background 0.3s;
+        }
+
+        .menu-link:hover {
+            background-color: #d4af37;
+            color: #2c1e14;
+        }
+
+        .active {
+            background-color: #d4af37;
+            color: #2c1e14;
+        }
+
+        main {
+            max-width: 900px; 
+            margin: 40px auto;
+            background-color: #ffffff; 
+            padding: 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 50px; 
+            border: 1px solid #d4af37;
+        }
+
+        .titulo-leyenda {
+            color: #4a0404;
+            font-size: 3em;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .img-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .imagen-principal, .imagen-historia {
+            width: 90%;
+            max-width: 550px;
+            border: 6px solid #2c1e14;
+            border-radius: 30px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: block;
+            margin: 0 auto;
+        }
+
+        .historia-texto {
+            font-size: 1.2em;
+            line-height: 1.8;
+            text-align: justify;
+            color: #2c1e14;
+        }
+
+        .dato-curioso {
+            background-color: #2c1e14;
+            color: #d4af37;
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 8px solid #4a0404;
+            margin-top: 40px;
+            font-style: italic;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            color: #2c1e14;
+            padding: 40px;
+            font-weight: bold;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #d4af37, transparent);
+            margin: 40px 0;
+        }
+   

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leyendas del Llano - El Silbón</title>
+    <link rel="icon" href="img/paginalogo.png" type="image/png">
+    <link rel= "stylesheet" href="css/estilosilbon.css">
+    
+</head>
+<body>
+
+    <header>
+        <h1>LEYENDAS DEL LLANO</h1>
+        <div class="tagline">"Donde la realidad termina y el susurro de la noche comienza..."</div>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-link">INICIO</a>
+        <a href="silbon.html" class="menu-link active">EL SILBÓN</a>
+        <a href="personajes/sayona.html" class="menu-link">LA SAYONA</a>
+        <a href="personajes/Florentino.html" class="menu-link">FLORENTINO</a>
+        <a href="personajes/LuzCaraballo.html" class="menu-link">LUZ CARABALLO</a>
+        <a href="personajes/anima.html" class="menu-link">ÁNIMA DE TAGUAPIRE</a>
+        <a href="personajes/hachador.html" class="menu-link">EL HACHADOR</a>
+    </nav>
+
+    <main>
+        <h2 class="titulo-leyenda">El Silbón</h2>
+        
+        <div class="carousel-contenedor">
+            <div class="carousel-slides">
+                <img src="img/El silbon.png" class="carousel-slide active" alt="El Silbón - Foto 1">
+                <img src="img/2.png" class="carousel-slide" alt="El Silbón - Foto 2">
+                <img src="img/3.png" class="carousel-slide" alt="El Silbón - Foto 3">
+                <img src="img/4.png" class="carousel-slide" alt="El Silbón - Foto 4">
+                <img src="img/5.png" class="carousel-slide" alt="El Silbón - Foto 5">
+            </div>
+            <button class="carousel-btn btn-prev">&#10094;</button>
+            <button class="carousel-btn btn-next">&#10095;</button>
+        </div>
+
+        <div class="historia-texto">
+            <p style="font-size: 1.3em; color: var(--rojo-mistico); text-align: center; line-height: 1.5;">
+                <b>Si escuchas un silbido que parece venir de muy lejos... ten cuidado. En realidad, está justo detrás de ti.</b>
+            </p>
+            
+            <hr>
+
+            <p>La historia cuenta que todo comenzó con un joven malcriado y caprichoso. Un día, al no recibir la cena que quería, estalló en una furia ciega y asesinó a su propio padre en pleno monte.</p>
+            
+            <p>Su abuelo, al descubrir el horrendo crimen, le impuso un castigo eterno que trasciende la muerte: lo mandó a azotar, le frotó ají picante en las heridas abiertas para que el dolor nunca cesara y soltó a los perros hambrientos tras él para perseguirlo por la eternidad.</p>
+
+            <div class="video-container">
+                <h3 style="color: #f5e6d3; text-align: center; margin-top: 0; font-family: sans-serif; letter-spacing: 1px;">Documental / Animación de la Leyenda</h3>
+                <video controls poster="img/miniatura-video.svg">
+                    <source src="img/VIDEO SILBON .mp4" type="video/mp4">
+                    Tu navegador no soporta reproducción de video.
+                </video>
+            </div>
+            
+            <p>Desde entonces, el joven vaga por la sabana convertido en un gigante esquelético de seis metros, cargando un saco viejo que contiene los huesos de su progenitor. Su presencia se anuncia con un silbido característico que suena como las notas musicales: <i>Do, Re, Mi, Fa, Sol, La, Si...</i></p>
+        </div>
+
+        <div class="dato-curioso">
+            "Dicen los llaneros que si escuchas el silbido cerca, no hay de qué temer, pues el Silbón está lejos. Pero si el silbido se escucha lejano, reza... porque lo tienes al lado."
+        </div>
+
+        <div class="audio-container">
+            <p style="margin-top: 0; font-weight: bold; font-size: 1.1em;">Escucha el silbido del gigante:</p>
+            <audio controls>
+                <source src="videos/audiomass-output.mp3" type="audio/mpeg">
+                Tu navegador no soporta la reproducción de audio.
+            </audio>
+        </div>
+
+        <hr>
+
+        <section class="seccion-encuesta">
+            <h3 style="text-align: center; color: var(--rojo-mistico); font-size: 2.2em; margin-top: 0;">¿Qué te parece esta leyenda?</h3>
+            <p style="text-align: center; font-style: italic;">Déjanos tus impresiones sobre el gigante de la sabana.</p>
+            
+            <form id="form-whatsapp" class="formulario-leyenda">
+                <div class="grupo-input">
+                    <label for="nombre">Tu Nombre:</label>
+                    <input type="text" id="nombre" required placeholder="Ej. Juan Pérez">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="origen">¿De qué región nos visitas?</label>
+                    <input type="text" id="origen" required placeholder="Ej. Estado Apure / Caracas">
+                </div>
+
+                <div class="grupo-input">
+                    <label>¿Has escuchado alguna vez el silbido en la vida real?</label>
+                    <div class="opciones-radio">
+                        <input type="radio" id="si" name="escuchado" value="Sí, ¡qué miedo!" checked> 
+                        <label for="si">Sí, ¡qué miedo!</label><br style="margin-bottom: 8px;">
+                        <input type="radio" id="no" name="escuchado" value="No, por suerte."> 
+                        <label for="no">No, por suerte.</label>
+                    </div>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="opinion">¿Qué es lo que más te aterra de El Silbón?</label>
+                    <textarea id="opinion" rows="4" required placeholder="Cuéntanos qué te causa más escalofríos..."></textarea>
+                </div>
+
+                <button type="submit" class="boton-enviar">💬 ENVIAR REPORTE A WHATSAPP</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 - Maria de los Angeles Esteban Arrieta
+    </footer>
+
+    <script src="js/silbon.js"></script>
+    <button id="toggle-luces" class="btn-flotante">Apagar las Luces</button>
+    <script src="js/modo-oscuro.js"></script>
+
+</body>
+</html>

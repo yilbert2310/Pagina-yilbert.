@@ -1,0 +1,17 @@
+#toggle-luces.btn-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    padding: 10px 20px;
+    background-color: #1a100b;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#toggle-luces.btn-flotante:hover {
+    background-color: #3d2616;
+}

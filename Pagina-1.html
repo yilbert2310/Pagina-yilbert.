@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Silbón - Leyendas del Llano</title>
+    <style>
+        
+        body { 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Georgia', serif; 
+            background-color: #1a120b; 
+            color: #333;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background-color: #4a0404;
+            color: #f5e6d3;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        header h1 { margin: 0; font-size: 2.5em; letter-spacing: 2px; }
+
+       
+        nav {
+            background-color: #2c1e14;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #4a0404;
+        }
+
+        .menu-link {
+            color: #f5e6d3;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+
+        .menu-link:hover { background-color: #4a0404; color: #d4af37; }
+        .active { background-color: #4a0404; color: #d4af37; border-bottom: 3px solid #d4af37; }
+
+  
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #f5e6d3;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            border-radius: 8px;
+            min-height: 80vh;
+        }
+
+        .titulo-leyenda {
+            color: #4a0404;
+            font-size: 3em;
+            text-align: center;
+            border-bottom: 2px solid #4a0404;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+
+        .contenedor-imagen {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .imagen-silbon {
+            width: 100%;
+            max-width: 500px;
+            border: 8px solid #2c1e14;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .historia-texto {
+            font-size: 1.2em;
+            line-height: 1.8;
+            text-align: justify;
+            color: #1a120b;
+        }
+
+        .dato-curioso {
+            background-color: #2c1e14;
+            color: #d4af37;
+            padding: 20px;
+            border-left: 5px solid #4a0404;
+            margin-top: 40px;
+            font-style: italic;
+        }
+
+        footer { text-align: center; color: #f5e6d3; padding: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LEYENDAS DEL LLANO</h1>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-link">INICIO</a>
+        <a href="silbon.html" class="menu-link active">EL SILBÓN</a>
+        <a href="personajes/sayona.html" class="menu-link">LA SAYONA</a>
+        <a href="personajes/Florentino.html" class="menu-link">FLORENTINO</a>
+        <a href="personajes/LuzCaraballo.html" class="menu-link">LUZ CARABALLO</a>
+        <a href="personajes/anima.html" class="menu-link">ÁNIMA DE TAGUAPIRE</a>
+        <a href="personajes/hachador.html" class="menu-link">EL HACHADOR</a>
+    </nav>
+
+    <main>
+        <h2 class="titulo-leyenda">El Silbón</h2>
+
+        <div class="contenedor-imagen">
+            <img src="img/El silbon.png" alt="El Silbón" class="imagen-silbon">
+        </div>
+
+        <div class="historia-texto">
+            <p><b>Si escuchas un silbido que parece venir de muy lejos... ten cuidado. En realidad, está justo detrás de ti.</b></p>
+            
+            <p>La historia cuenta que todo comenzó con un joven malcriado y caprichoso. Un día, al no recibir la cena que quería, estalló en una furia ciega y asesinó a su propio padre en pleno monte.</p>
+            
+            <p>Su abuelo, al descubrir el horrendo crimen, le impuso un castigo eterno que trasciende la muerte: lo mandó a azotar, le frotó ají picante en las heridas abiertas para que el dolor nunca cesara y soltó a los perros hambrientos tras él para perseguirlo por la eternidad.</p>
+            
+            <p>Desde entonces, el joven vaga por la sabana convertido en un gigante esquelético de seis metros, cargando un saco viejo que contiene los huesos de su progenitor. Su presencia se anuncia con un silbido característico que suena como las notas musicales: <i>Do, Re, Mi, Fa, Sol, La, Si...</i></p>
+        </div>
+
+        <div class="dato-curioso">
+            "Dicen los llaneros que si escuchas el silbido cerca, no hay de qué temer, pues el Silbón está lejos. Pero si el silbido se escucha lejano, reza... porque lo tienes al lado."
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 - Maria de los Angeles Esteban Arrieta
+    </footer>
+
+</body>
+</html>
